@@ -44,7 +44,26 @@ To develop the basic To-Do List features, including adding, viewing, and complet
 - Agile Scrum Framework
 - Feature: Display all Tasks
 - This feature allows users to view all tasks in the to do list
+6. Development Progress
 
+The team is organizing the development of the To-Do List Management System using the Agile Scrum framework.
+
+Current Development Tasks
+
+- Task creation and management.
+- Viewing all tasks.
+- Editing existing tasks.
+- Deleting tasks.
+- Marking tasks as completed.
+- Setting task priorities.
+
+Collaboration
+
+Team members contribute through separate Git branches and GitHub Pull Requests. Changes are reviewed before being merged into the main branch.
+
+Sprint Workflow
+
+Backlog → Sprint To-Do → In Progress → In Review → Done
 
 
 
