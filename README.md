@@ -41,16 +41,4 @@ To develop the basic To-Do List features, including adding, viewing, and complet
 - GitHub Projects
 - Git
 - GitHub Pull Requests
-- Agi
-- Feature: Add a new task
-- This feature allows users to create a new tasks in the to-do list
--
--
--
--
--
--
--
--
--
-- le Scrum Framework
+- Agile Scrum Framework
