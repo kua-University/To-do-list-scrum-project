@@ -64,6 +64,32 @@ Team members contribute through separate Git branches and GitHub Pull Requests. 
 Sprint Workflow
 
 Backlog → Sprint To-Do → In Progress → In Review → Done
+3. Main Product Features
+
+1. Add New Tasks
+
+Allows users to create and add new tasks to their to-do list.
+
+2. View All Tasks
+
+Allows users to see all their tasks and check their current status.
+
+3. Edit Existing Tasks
+
+Allows users to update task details when changes are needed.
+
+4. Delete Tasks
+
+Allows users to remove tasks they no longer need.
+
+5. Mark Tasks as Completed
+
+Allows users to mark finished tasks as completed.
+
+6. Set Task Priorities
+
+Allows users to organize tasks based on their importance using priority levels such as High, Medium, and Low.
+
 
 
 
