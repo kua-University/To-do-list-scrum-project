@@ -42,3 +42,18 @@ To develop the basic To-Do List features, including adding, viewing, and complet
 - Git
 - GitHub Pull Requests
 - Agile Scrum Framework
+- Feature: Display all Tasks
+- This feature allows users to view all tasks in the to do list
+
+
+
+
+
+
+
+
+
+
+
+
+
