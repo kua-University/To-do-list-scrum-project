@@ -1,0 +1,16 @@
+## Add Task Component
+
+**Description:**
+
+The Add Task component allows users to create and add new tasks to their To-Do List. Users enter a task title and description, set a priority level, and choose a due date. After clicking the "Add Task" button, the new task is added to the task list.
+
+**Main Functions:**
+- Enter a task title.
+- Add a task description.
+- Select task priority (High, Medium, or Low).
+- Set a due date.
+- Save the task to the task list.
+
+**Expected Result:**
+
+The system successfully adds the new task and displays it in the user's To-Do List.
